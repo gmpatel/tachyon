@@ -1,14 +1,14 @@
 {
   "app": "tachyon",
-  "version": "1.5.8",
-  "build": "2026.11.26.1223",
-  "versionCode": 3630983,
+  "version": "1.5.9",
+  "build": "2026.11.29.1250",
+  "versionCode": 3635330,
   "whatsNew": [
-    "Tachyon opens again after it was left in the background, with no need to force stop it",
-    "A channel's volume and audio / subtitle choices stay when your provider renumbers its channels",
-    "Refresh Library asks first when the library was updated in the last 3 hours; automatic updates stay at once a week",
-    "Problem reports are sent even when the player was left in the background",
-    "Fixes for TV boxes"
+    "Continue Watching starts at once: the part around where you stopped stays on your device",
+    "Resume a Little Earlier: come back up to 60 s before where you left off (10 s by default)",
+    "Continue Watching Cards: Last Frame Only, Last Frame + Poster or Wide Poster",
+    "175 Tachyon Hologram looks, each shown before any repeats",
+    "Fixes for TV volume over HDMI and for TV boxes"
   ],
   "links": {
     "site": "https://gmpatel.github.io/tachyon/",
