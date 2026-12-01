@@ -1,14 +1,14 @@
 {
   "app": "tachyon",
-  "version": "1.6.0",
-  "build": "2026.12.01.0627",
-  "versionCode": 3637827,
+  "version": "1.6.1",
+  "build": "2026.12.01.1036",
+  "versionCode": 3638076,
   "whatsNew": [
-    "Minimal Player Overlay: a lighter player look that keeps the picture clear (Settings → Playback)",
-    "Movies read ahead onto storage, so slow providers stop less often",
-    "Steadier live TV on computers: fewer false warnings, quicker recovery",
-    "50 new origami Tachyon Hologram looks (225 in all)",
-    "Your Line speed and the stream's route both shown again, plus many fixes"
+    "Skip Back and Skip Forward: choose how far one press goes, 5 to 90 seconds (Settings → Playback)",
+    "Pressed again and again or held, skips speed up, from the player's buttons as well as the remote",
+    "Minimal player: the skip labels sit right in the middle, and a pinned Stream Info line shows in its top bar",
+    "The remote moves along the Minimal player's top buttons as expected",
+    "The Subtitles button stays available while subtitles play"
   ],
   "links": {
     "site": "https://gmpatel.github.io/tachyon/",
