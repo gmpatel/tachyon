@@ -1,14 +1,14 @@
 {
   "app": "tachyon",
-  "version": "1.6.1",
-  "build": "2026.12.01.1036",
-  "versionCode": 3638076,
+  "version": "1.6.2",
+  "build": "2026.12.03.1352",
+  "versionCode": 3641152,
   "whatsNew": [
-    "Skip Back and Skip Forward: choose how far one press goes, 5 to 90 seconds (Settings → Playback)",
-    "Pressed again and again or held, skips speed up, from the player's buttons as well as the remote",
-    "Minimal player: the skip labels sit right in the middle, and a pinned Stream Info line shows in its top bar",
-    "The remote moves along the Minimal player's top buttons as expected",
-    "The Subtitles button stays available while subtitles play"
+    "While a channel is spinning, Play / Pause becomes Reconnect Stream: one press gets it going again",
+    "A channel that sends no sound now says so (No Sound)",
+    "Channels whose clock keeps racing are left to play, without repeated blackouts",
+    "A slow movie start is no longer reported as unplayable",
+    "The channel wheel's bar is a little more see-through"
   ],
   "links": {
     "site": "https://gmpatel.github.io/tachyon/",
