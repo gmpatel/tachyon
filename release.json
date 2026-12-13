@@ -1,14 +1,15 @@
 {
   "app": "tachyon",
-  "version": "1.6.2",
-  "build": "2026.12.03.1352",
-  "versionCode": 3641152,
+  "version": "1.6.3",
+  "build": "2026.12.14.0827",
+  "versionCode": 3656667,
   "whatsNew": [
-    "While a channel is spinning, Play / Pause becomes Reconnect Stream: one press gets it going again",
-    "A channel that sends no sound now says so (No Sound)",
-    "Channels whose clock keeps racing are left to play, without repeated blackouts",
-    "A slow movie start is no longer reported as unplayable",
-    "The channel wheel's bar is a little more see-through"
+    "Picture in Picture (turn it on in Settings): watch two services at once, swap them, move and size the small one",
+    "The player's Playback menu now holds all of Settings, the picture playing on",
+    "Leaving the player switches the picture off like an old TV",
+    "Clear words when a login has expired, a channel isn't in your plan or its server is down",
+    "Movies on computers no longer reconnect every few minutes",
+    "Fresh Hologram shows"
   ],
   "links": {
     "site": "https://gmpatel.github.io/tachyon/",
