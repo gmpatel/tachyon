@@ -491,6 +491,8 @@
         ? 'android-tv'
         : /Android/i.test(ua)
           ? 'android'
+          : /iPhone|iPad|iPod|AppleTV|Apple TV/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1)
+            ? 'apple' // the Apple app (Coming Soon); an iPad asking for the desktop site says "Macintosh" with touch
           : /Macintosh|Mac OS X/i.test(ua) && !/Mobile|iPhone|iPad/i.test(ua)
             ? 'mac'
             : /Windows/i.test(ua)
@@ -548,6 +550,7 @@
       if (/AFT|Fire TV|Silk/i.test(ua)) return 'fire-tv'
       if (/Android/i.test(ua) && /TV|BRAVIA|AFT|GoogleTV|SmartTV/i.test(ua)) return 'android-tv'
       if (/Android/i.test(ua)) return 'android'
+      if (/iPhone|iPad|iPod|AppleTV|Apple TV/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1)) return 'apple'
       if (/Macintosh|Mac OS X/i.test(ua) && !/Mobile/i.test(ua)) return 'mac'
       if (/Windows/i.test(ua)) return 'windows'
       if (/Linux|X11|CrOS/i.test(ua)) return 'linux'

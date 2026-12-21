@@ -2947,3 +2947,140 @@ details.q .a {
   color: var(--text);
   opacity: 0.75;
 }
+
+/* the Apple app (iPhone · iPad · Apple TV, 2026-12-22): Coming Soon — the hero badge's small tag, the footer's tag and
+   the Download card's dashed App Store box (icon · label, the chip at the end) */
+.plat-soon,
+.foot-soon {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--warn);
+  background: rgba(251, 191, 36, 0.1);
+  border: 1px solid rgba(251, 191, 36, 0.3);
+  vertical-align: middle;
+}
+.plat-soon {
+  margin-left: 2px;
+}
+.dlf-apple .dlf-main {
+  justify-content: flex-start;
+}
+.dlf-apple .dlf-main .chip {
+  margin-left: auto;
+}
+
+/* Store Listing Kit (store-listing.html, 2026-12-22): section chips, the listing texts' code boxes (Copy), tile grids */
+.kit {
+  padding-bottom: 72px;
+}
+.kit-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 36px;
+}
+.kit-nav .chip:hover {
+  text-decoration: none;
+  color: var(--text);
+}
+.kit-group,
+.kit-text {
+  margin-top: 48px;
+  scroll-margin-top: 90px;
+}
+.kit-group h2,
+.kit-text-head h2 {
+  margin: 0 0 18px;
+  font-size: 22px;
+}
+.kit-text-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.kit-text .prose {
+  max-width: none;
+}
+.kit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px;
+}
+.kit-grid.kit-tall {
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+}
+.kit-tile {
+  margin: 0;
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+.kit-tile a {
+  display: block;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--line-2);
+  background: rgba(255, 255, 255, 0.03);
+}
+.kit-tile a:hover {
+  border-color: rgba(255, 255, 255, 0.3);
+}
+.kit-tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.kit-tile figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.kit-tile figcaption b {
+  font-weight: 600;
+  color: var(--text);
+}
+.kit-tile figcaption span {
+  white-space: nowrap;
+}
+.kit-note {
+  margin-top: 40px;
+}
+.md-code {
+  position: relative;
+  margin: 12px 0 20px;
+}
+.md-code pre {
+  margin: 0;
+  padding: 16px 18px 16px;
+  padding-right: 96px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid var(--line-2);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 13.5px;
+  line-height: 1.55;
+  text-align: left;
+}
+.md-code .btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+.md-code pre code {
+  background: none;
+  border: 0;
+  padding: 0;
+  font-size: inherit;
+  color: inherit;
+}
