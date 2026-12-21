@@ -162,12 +162,15 @@ catalog (the icons that ship in the build — Apple wants the store icon and the
 App Store Connect takes no separate icon upload any more: the icon comes from the build. The files are here for the
 listing record, the website and reviews.
 
-### Screenshots — STILL TO TAKE (from the Apple app, demo service only)
+### Screenshots — TAKEN 2026-12-22 (the Apple app, demo service only)
 
 Real captures of the Apple app on the simulators (or devices), on the built-in **GDroid Fake** demo service only (a
 fresh install, demo picked, no real service ever added). Never Android captures or mock-ups dressed as an iPhone: Apple
-wants the app itself. The folders below don't exist until the captures are taken; `--check` then checks every size and
-that no file has alpha.
+wants the app itself. Taken with `tools/ios/store-shots.sh iphone|ipad|tv` on fresh "Tachyon Shots" simulators (the
+Debug build's switches open each screen; flattened to RGB); `--check` checks every size and that no file has alpha. The
+set: 01 Home · 02 Live TV · 03 Movies · 04 Series · 05 TV Guide · 06 the player on a live demo channel · 07 the player on
+a demo movie · 08 Settings — iPhone 6.9″ 1320 × 2868 (the two player shots landscape 2868 × 1320), iPad 13″ 2064 × 2752
+(upright = the phone layout), Apple TV 1920 × 1080. A retake: `ONLY=<name> tools/ios/store-shots.sh <set>`.
 
 | Folder (`store-listing/screenshots/`) | Device to capture on | Size (portrait unless noted) | How many |
 |---|---|---|---|
@@ -272,7 +275,7 @@ Connect, never in this kit.
 - [ ] Bundle ID decided once (`app.tachyon.ios` today) and the App ID registered — see the private set-up notes.
 - [ ] Build signed with the account's team, uploaded (iOS + tvOS), export compliance answered.
 - [ ] Every description line checked against that build (§2 note).
-- [ ] Screenshots taken on the demo service: iPhone 6.9", iPad 13", Apple TV (§3), `--check` clean.
+- [x] Screenshots taken on the demo service: iPhone 6.9", iPad 13", Apple TV (§3), `--check` clean (2026-12-22).
 - [ ] Age rating (§4), App Privacy (§5), content rights, price, territories filled.
 - [ ] Review notes (§7) pasted, contact filled.
 - [ ] The website: swap the Apple "Coming Soon" box for the App Store link the day the listing is live
