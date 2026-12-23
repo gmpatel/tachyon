@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="img/icon32.png">
 <link rel="icon" type="image/png" sizes="128x128" href="img/icon128.png">
 <link rel="apple-touch-icon" href="img/icon128.png">
-<link rel="stylesheet" href="site.css?v=1.6.4">
+<link rel="stylesheet" href="site.css?v=1.6.5">
 </head>
 <body>
 <div class="nav"><div class="wrap">
@@ -26,18 +26,20 @@
 </div></div>
 <main class="wrap doc">
 <h1>Sunflow — Privacy Policy</h1>
-<p><em>Last updated: 23 December 2026</em></p>
-<p>Sunflow is a Chrome extension that shows your home solar system's live figures. It is made by GDroid. This policy explains what Sunflow handles, where it goes and how to remove it.</p>
+<p><em>Last updated: 24 December 2026</em></p>
+<p>Sunflow is a Chrome extension and an Android app (with home-screen widgets) that show your home solar system's live figures. Both are made by GDroid. This policy covers both: what Sunflow handles, where it goes and how to remove it.</p>
 <h2>The short version</h2>
-<ul><li>Sunflow has <strong>no server of its own</strong>. Nothing is sent to us, ever.</li><li>Your inverter login is <strong>encrypted on your computer</strong> and only sent to your inverter's own service, to sign in.</li><li><strong>No analytics, no ads, no tracking, no selling of data.</strong></li><li>Sunflow is <strong>read-only</strong>: it never changes your inverter's settings.</li></ul>
+<ul><li>Sunflow has <strong>no server of its own</strong>. Nothing is sent to us, ever.</li><li>Your inverter login is <strong>encrypted on your device</strong> (computer or phone) and only sent to your inverter's own service, to sign in.</li><li><strong>No analytics, no ads, no tracking, no selling of data.</strong></li><li>Sunflow is <strong>read-only</strong>: it never changes your inverter's settings.</li></ul>
 <h2>What Sunflow handles</h2>
-<table><thead><tr><th>Data</th><th>Why</th><th>Where it goes</th></tr></thead><tbody><tr><td>Your inverter service login (account and password, or an API key), your inverter's serial number</td><td>To read your system's figures</td><td>Stored encrypted in Chrome on your computer. Sent only to the service you chose (Solinteg, SolarEdge) or to your own inverter on your home network (Fronius). For Solinteg, only the scrambled (hashed) password form the Solinteg app itself sends is kept — never the password you type.</td></tr><tr><td>Your system's figures and details (power, energy, plant name and address, battery, schedule)</td><td>To show them</td><td>Read from your inverter's service; kept in Chrome on your computer.</td></tr><tr><td>Your plant's location (coordinates from your inverter's service)</td><td>Weather and the sun's position</td><td>Sent to <a href="https://open-meteo.com/en/terms">Open-Meteo</a> for the forecast and to <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Nominatim</a> to name the place. Nothing else is sent with it.</td></tr><tr><td>Your choices (inverter, toolbar icon, view angle, sync switches)</td><td>To remember them</td><td>Kept in Chrome.</td></tr></tbody></table>
-<h2>Sync between your computers (optional, on by default)</h2>
+<table><thead><tr><th>Data</th><th>Why</th><th>Where it goes</th></tr></thead><tbody><tr><td>Your inverter service login (account and password, or an API key), your inverter's serial number</td><td>To read your system's figures</td><td>Stored encrypted on your device (in Chrome; on Android with a key held by the Android Keystore). Sent only to the service you chose (Solinteg, FoxESS, SolarEdge) or to your own inverter on your home network (Fronius). For Solinteg and FoxESS, only the scrambled (hashed) password form their own apps send is kept — never the password you type.</td></tr><tr><td>Your system's figures and details (power, energy, plant name and address, battery, schedule)</td><td>To show them (in the app, the extension and your widgets)</td><td>Read from your inverter's service; kept on your device only.</td></tr><tr><td>Your plant's location (coordinates from your inverter's service)</td><td>Weather and the sun's position</td><td>Sent to <a href="https://open-meteo.com/en/terms">Open-Meteo</a> for the forecast and to <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Nominatim</a> to name the place. Nothing else is sent with it.</td></tr><tr><td>Your choices (inverter, toolbar icon, view angle, widget pages, refresh interval, sync switches)</td><td>To remember them</td><td>Kept on your device.</td></tr></tbody></table>
+<h2>Android app</h2>
+<ul><li>Permissions: <strong>internet</strong> and <strong>network state</strong> only — no location, contacts, storage, camera or microphone.</li><li>Widgets and the optional background refresh (Settings → Background Refresh, every 15 / 30 / 60 minutes or Off) read your inverter's service the same way the app does.</li><li>Nothing is included in Android backups or device transfers: a new phone starts fresh.</li><li>No Google Play services, analytics or crash reporting libraries are used.</li></ul>
+<h2>Sync between your computers (extension, optional, on by default)</h2>
 <p>When <strong>Sync With My Other Computers</strong> is on in Sunflow's settings, your choices and the daily totals of past days are copied through <strong>Chrome Sync</strong> to your other computers signed in to the same Chrome profile. With <strong>Include My Login</strong> on, your login goes too — <strong>encrypted by Sunflow</strong> before it leaves your computer, inside Chrome Sync's own encryption. Chrome Sync is a Google service under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. Switch either off in Sunflow's settings at any time; the synced copies are then removed.</p>
 <h2>What Sunflow never does</h2>
-<ul><li>No data is sent to the developer or any server other than those listed above.</li><li>No analytics, advertising, tracking or profiling; data is never sold or shared for other purposes.</li><li>No reading of your browsing, tabs or web pages.</li><li>No changes to your inverter: Sunflow only reads.</li></ul>
+<ul><li>No data is sent to the developer or any server other than those listed above.</li><li>No analytics, advertising, tracking or profiling; data is never sold or shared for other purposes.</li><li>No reading of your browsing, tabs, web pages, other apps or files.</li><li>No changes to your inverter: Sunflow only reads.</li></ul>
 <h2>Removing your data</h2>
-<ul><li><strong>Sign out / change inverter:</strong> Settings → Change.</li><li><strong>Stop syncing:</strong> Settings → switch off Sync With My Other Computers (removes the synced copy).</li><li><strong>Everything:</strong> remove the extension (chrome://extensions → Sunflow → Remove); Chrome deletes all of Sunflow's data on that computer. Switch sync off first to remove the synced copy too.</li></ul>
+<ul><li><strong>Sign out / change inverter:</strong> Settings → Change.</li><li><strong>Stop syncing:</strong> Settings → switch off Sync With My Other Computers (removes the synced copy).</li><li><strong>Everything (extension):</strong> remove the extension (chrome://extensions → Sunflow → Remove); Chrome deletes all of Sunflow's data on that computer. Switch sync off first to remove the synced copy too.</li><li><strong>Android:</strong> Settings → Remove on a system deletes its login and figures; uninstalling the app (or Android Settings → Apps → Sunflow → Clear storage) deletes everything Sunflow kept.</li></ul>
 <h2>Children</h2>
 <p>Sunflow is not directed at children.</p>
 <h2>Changes</h2>
@@ -47,9 +49,9 @@
 <p>This policy is written in good faith by an individual developer and isn't legal advice.</p>
 </main>
 <footer><div class="wrap">
-  <span>© 2026 GDroid (GP) · Sunflow 1.6.4</span>
+  <span>© 2026 GDroid (GP) · Sunflow 1.6.5</span>
   <div class="links"><a href="privacy.html">Privacy Policy</a><a href="./#support">Support</a><a href="./#news">What’s New</a></div>
-  <p class="fine">Sunflow is an independent project and is not affiliated with or endorsed by Solinteg, SolarEdge or Fronius. Product names are trademarks of their owners. Chrome is a trademark of Google LLC.</p>
+  <p class="fine">Sunflow is an independent project and is not affiliated with or endorsed by Solinteg, FoxESS, SolarEdge or Fronius. Product names are trademarks of their owners. Chrome, Android and Google Play are trademarks of Google LLC.</p>
 </div></footer>
 </body>
 </html>
